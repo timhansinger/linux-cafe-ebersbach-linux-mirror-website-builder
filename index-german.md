@@ -4,7 +4,7 @@ Diese Maschine stellt einen lokalen apt-Mirror sowie ein Hilfsskript für Update
 
 ## Führen Sie dies auf Ihrem Client-Rechner aus
 
-1. `Terminal` öffnen
+1. `Terminal` öffnen und das Fenster maximieren - das Skript benötigt etwas Platz um alles korrekt darzustellen
 2. Den folgenden Befehl kopieren
    ```bash
    curl -fsSL http://linux-mirror.local/setup.sh | bash -s -- run --post-install
