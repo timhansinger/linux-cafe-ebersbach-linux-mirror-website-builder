@@ -4,7 +4,7 @@ set -e
 SCRIPT_DIR=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" &> /dev/null && pwd)
 
 # Install prerequisites
-apt install pandoc
+apt install -y pandoc
 
 MARKDOWN=index-german.md
 CSS="github-markdown-light.css"
